@@ -1,0 +1,6 @@
+# SMSModTemplate — Libraries
+# This folder holds game DLLs needed for compilation.
+# See README.md in this folder for setup instructions.
+# Do NOT commit the actual .dll files to version control.
+*.dll
+!.gitkeep
